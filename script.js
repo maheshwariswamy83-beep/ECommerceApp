@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000";
+const API_URL = "https://ecommerceapp-5kx5.onrender.com";
 
 let token = localStorage.getItem("token");
 let cart = [];
